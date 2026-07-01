@@ -1,0 +1,29 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "stablium"
+version = "${version}"
+displayName = "Stablium"
+authors = "Stablium Team"
+description = '''
+A server-side optimization mod for NeoForge 1.21.1. Features tick budgeting, entity prioritization, dynamic mob caps, block tick balancing, chunk load optimization, and collision caching.
+'''
+
+[[dependencies.stablium]]
+modId = "neoforge"
+mandatory = true
+versionRange = "[21,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.stablium]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[mixins]]
+config = "stablium.mixins.json"

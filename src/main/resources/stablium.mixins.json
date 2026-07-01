@@ -1,0 +1,15 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "com.stablium.mixin",
+    "compatibilityLevel": "JAVA_21",
+    "server": [
+        "BlockUpdateBudgetMixin",
+        "EntityActivationRangeMixin",
+        "HopperIdleMixin",
+        "RandomTickLevelingMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 0
+    }
+}
